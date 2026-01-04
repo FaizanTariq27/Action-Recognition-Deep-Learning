@@ -46,14 +46,35 @@ npm start
 ```
 ✅ App opens at: http://localhost:3000
 
+## 📦 Download Model Files (Required!)
+
+⚠️ **Important:** The model files are too large for the repository. Download them separately:
+
+### Option 1: Download from Releases (Recommended)
+1. Go to [Releases](https://github.com/FaizanTariq27/Action-Recognition-Deep-Learning/releases/tag/v1.0)
+2. Download these files:
+   - `model_cnn_lstm.pth` (121 MB)
+   - `vocabulary.pkl`
+3. Place both files in the `backend/` folder
+
+### Option 2: Direct Download Links
+- [Download model_cnn_lstm.pth](https://github.com/FaizanTariq27/Action-Recognition-Deep-Learning/releases/download/v1.0/model_cnn_lstm.pth)
+- [Download vocabulary.pkl](https://github.com/FaizanTariq27/Action-Recognition-Deep-Learning/releases/download/v1.0/vocabulary.pkl)
+
+**Your backend folder should have:**
+```
+backend/
+├── main.py
+├── model.py
+├── model_cnn_lstm.pth    ← Download this
+├── vocabulary.pkl         ← Download this
+└── requirements.txt
+```
 
 ## 📋 Requirements
 
 - Python 3.8 or higher
 - Node.js 14 or higher
-- Required model files (included in backend folder):
-  - `model_cnn_lstm.pth`
-  - `vocabulary.pkl`
 
 ## 📁 Project Structure
 
